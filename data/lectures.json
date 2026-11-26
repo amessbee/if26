@@ -85,6 +85,16 @@
   ],
   "worksheets": [
     {
+      "date": "2026-11-26",
+      "title": "Worksheet 26",
+      "link": "resources/worksheets/ws26.pdf"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Worksheet 25",
+      "link": "resources/worksheets/ws25.pdf"
+    },
+    {
       "date": "2026-10-29",
       "title": "Worksheet 19",
       "link": "resources/worksheets/ws19.pdf"
@@ -136,6 +146,16 @@
     }
   ],
   "slides": [
+    {
+      "date": "2026-11-26",
+      "title": "Lecture 26 — Counting and Pascal's Triangle",
+      "link": "resources/slides/l26.pdf"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Lecture 25 — Counting and Ordering",
+      "link": "resources/slides/l25.pdf"
+    },
     {
       "date": "2026-11-19",
       "title": "Lecture 24 — Counting and Ordering",
