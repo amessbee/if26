@@ -2,6 +2,11 @@
   "items": [
     {
       "date": "2026-11-26",
+      "title": "The solutions for LQ1 and LQ2 have been uploaded.",
+      "body": "You can access them here: <a target=\"_blank\" href=\"resources/quizzes/lq1-solution.pdf\">LQ 1</a> and <a target=\"_blank\" href=\"resources/quizzes/lq2-solution.pdf\">LQ 2</a>"
+    },
+    {
+      "date": "2026-11-26",
       "title": "Lecture 25 and 26 slides posted",
       "body": "Slides for Lecture 25 and 26 are now available. <a target=\"_blank\" href=\"resources/slides/l25.pdf\">Download l25</a> <a target=\"_blank\" href=\"resources/slides/l26.pdf\">Download l26</a>"
     },

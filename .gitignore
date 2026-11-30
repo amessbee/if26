@@ -1,7 +1,7 @@
 
 resources/*/*.aux
 resources/*/*.log
-
+.vscode/*
 # Ignore Node.js dependencies
 node_modules/
 functions/node_modules/
