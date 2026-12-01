@@ -147,6 +147,11 @@
   ],
   "slides": [
     {
+      "date": "2026-12-01",
+      "title": "Lecture 27 — Graphs",
+      "link": "resources/slides/l27.pdf"
+    },
+    {
       "date": "2026-11-26",
       "title": "Lecture 26 — Counting and Pascal's Triangle",
       "link": "resources/slides/l26.pdf"
