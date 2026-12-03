@@ -1,6 +1,11 @@
 {
   "items": [
     {
+      "date": "2026-12-03",
+      "title": "Lecture 28 slides posted",
+      "body": "Slides for Lecture 28 (Graphs) are now available. <a target=\"_blank\" href=\"resources/slides/l28.pdf\">Download PDF</a>"
+    },
+    {
       "date": "2026-12-01",
       "title": "A practice final exam has been posted.",
       "body": "You can access it here: <a target=\"_blank\" href=\"resources/practice/pf1.pdf\">Practice Final</a> and <a target=\"_blank\" href=\"resources/practice/pf1-key.pdf\">Practice Final Key</a>"

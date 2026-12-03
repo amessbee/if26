@@ -147,6 +147,11 @@
   ],
   "slides": [
     {
+      "date": "2026-12-03",
+      "title": "Lecture 28 — Graphs and Paths",
+      "link": "resources/slides/l28.pdf"
+    },
+    {
       "date": "2026-12-01",
       "title": "Lecture 27 — Graphs",
       "link": "resources/slides/l27.pdf"
